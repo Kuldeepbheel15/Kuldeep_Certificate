@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Certificate 12004219</title>
+  <meta name="description" content="Professional certificate of completion">
+  <style>
+    :root{
+      --bg:#08111f;
+      --bg2:#0f1f36;
+      --paper:#fffdf8;
+      --ink:#172033;
+      --muted:#5d6676;
+      --gold:#b8892d;
+      --gold-soft:#e9d4a3;
+      --line:#eadfca;
+      --accent:#1f4d8f;
+      --shadow:0 24px 70px rgba(0,0,0,.28);
+    }
+
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{
+      min-height:100vh;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color:var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(201,163,79,.20), transparent 20rem),
+        radial-gradient(circle at bottom right, rgba(61,121,207,.18), transparent 22rem),
+        linear-gradient(135deg,var(--bg),var(--bg2));
+      padding:28px;
+    }
+
+    .page{
+      max-width:1180px;
+      margin:0 auto;
+    }
+
+    .certificate{
+      position:relative;
+      overflow:hidden;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.92), rgba(255,253,248,.98)),
+        var(--paper);
+      border-radius:28px;
+      box-shadow:var(--shadow);
+      border:1px solid rgba(255,255,255,.35);
+      isolation:isolate;
+    }
+
+    .certificate::before,
+    .certificate::after{
+      content:"";
+      position:absolute;
+      inset:16px;
+      border-radius:22px;
+      pointer-events:none;
+    }
+
+    .certificate::before{
+      border:2px solid rgba(184,137,45,.55);
+    }
+
+    .certificate::after{
+      inset:30px;
+      border:1px solid rgba(184,137,45,.18);
+    }
+
+    .top-glow{
+      height:14px;
+      background:linear-gradient(90deg,#8f6920, #f2dfab, #a67b25, #f2dfab, #8f6920);
+      box-shadow:0 2px 12px rgba(184,137,45,.35) inset;
+    }
+
+    .inner{
+      position:relative;
+      padding:34px 42px 34px;
+    }
+
+    .pattern{
+      position:absolute;
+      inset:auto 0 0 auto;
+      width:320px;
+      height:320px;
+      border-radius:50%;
+      background:radial-gradient(circle, rgba(184,137,45,.12), transparent 65%);
+      transform:translate(28%, 20%);
+      z-index:-1;
+    }
+
+    .greeting{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:10px 18px;
+      border:1px solid rgba(184,137,45,.28);
+      background:linear-gradient(180deg,#fffdfa,#f9f3e7);
+      border-radius:999px;
+      color:#6e4f18;
+      font-weight:700;
+      letter-spacing:.02em;
+      box-shadow:0 8px 20px rgba(184,137,45,.10);
+    }
+
+    .hero{
+      display:grid;
+      grid-template-columns:160px 1fr;
+      gap:28px;
+      align-items:center;
+      margin:24px 0 18px;
+    }
+
+    .logo-wrap{
+      position:relative;
+      width:160px;
+      height:160px;
+      margin:auto;
+      border-radius:50%;
+      padding:12px;
+      background:linear-gradient(180deg,#fff,#fbf6eb);
+      border:2px solid rgba(184,137,45,.36);
+      box-shadow:0 14px 34px rgba(27,39,61,.12);
+    }
+
+    .logo-wrap::before{
+      content:"";
+      position:absolute;
+      inset:-10px;
+      border-radius:50%;
+      border:1px dashed rgba(184,137,45,.5);
+    }
+
+    .logo{
+      width:100%;
+      height:100%;
+      object-fit:contain;
+      display:block;
+      border-radius:50%;
+      background:#fff;
+    }
+
+    .hero-copy{
+      text-align:center;
+      padding-right:28px;
+    }
+
+    .eyebrow{
+      display:inline-block;
+      margin-bottom:10px;
+      padding:8px 14px;
+      border-radius:999px;
+      background:rgba(31,77,143,.07);
+      color:var(--accent);
+      font-size:14px;
+      font-weight:700;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+    }
+
+    h1{
+      margin:0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size:clamp(2.2rem, 5vw, 4.5rem);
+      line-height:1.04;
+      color:#1a2233;
+      letter-spacing:.01em;
+    }
+
+    .subtitle{
+      margin:12px auto 0;
+      max-width:640px;
+      color:var(--muted);
+      font-size:1.02rem;
+      line-height:1.7;
+    }
+
+    .banner{
+      margin:30px auto;
+      max-width:960px;
+      border-radius:22px;
+      overflow:hidden;
+      border:1px solid rgba(184,137,45,.26);
+      background:#fbfaf6;
+      box-shadow:0 18px 30px rgba(23,32,51,.08);
+    }
+
+    .banner img{
+      display:block;
+      width:100%;
+      height:auto;
+    }
+
+    .details-shell{
+      display:grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(300px, .85fr);
+      gap:26px;
+      align-items:start;
+      margin-top:8px;
+    }
+
+    .details-card,
+    .aside-card{
+      background:linear-gradient(180deg, rgba(255,255,255,.92), rgba(249,245,236,.95));
+      border:1px solid rgba(184,137,45,.18);
+      border-radius:22px;
+      box-shadow:0 14px 28px rgba(16,24,40,.06);
+    }
+
+    .details-card{
+      padding:18px 24px;
+    }
+
+    .detail-row{
+      display:grid;
+      grid-template-columns: 220px 22px 1fr;
+      gap:14px;
+      align-items:center;
+      padding:18px 6px;
+      border-bottom:1px solid var(--line);
+    }
+
+    .detail-row:last-child{border-bottom:none}
+
+    .label{
+      font-family: Georgia, "Times New Roman", serif;
+      font-size:1.2rem;
+      font-weight:700;
+      color:#2a3242;
+    }
+
+    .sep{
+      text-align:center;
+      font-size:1.3rem;
+      color:#8d6b2c;
+      font-weight:700;
+    }
+
+    .value{
+      font-size:1.2rem;
+      color:#121a29;
+      font-weight:600;
+      word-break:break-word;
+    }
+
+    .aside-card{
+      padding:24px;
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+      min-height:100%;
+    }
+
+    .seal{
+      align-self:flex-start;
+      padding:10px 14px;
+      border-radius:12px;
+      border:1px solid rgba(184,137,45,.26);
+      background:linear-gradient(180deg,#fffaf0,#f7efd9);
+      color:#7c5c1e;
+      font-weight:800;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      font-size:.78rem;
+    }
+
+    .aside-card h2{
+      margin:0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size:1.9rem;
+      color:#1a2233;
+      line-height:1.15;
+    }
+
+    .aside-card p{
+      margin:0;
+      color:var(--muted);
+      line-height:1.75;
+      font-size:1rem;
+    }
+
+    .highlight{
+      display:grid;
+      gap:12px;
+      margin-top:6px;
+    }
+
+    .pill{
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      padding:14px 16px;
+      border-radius:16px;
+      background:#fff;
+      border:1px solid rgba(31,77,143,.08);
+      color:#283244;
+      font-weight:600;
+    }
+
+    .cta{
+      margin-top:28px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:18px;
+      padding:24px 26px;
+      border-radius:22px;
+      background:
+        linear-gradient(135deg, rgba(17,31,54,.97), rgba(31,77,143,.93));
+      color:#fff;
+      box-shadow:0 18px 34px rgba(10,20,39,.18);
+    }
+
+    .cta h3{
+      margin:0 0 8px;
+      font-size:1.8rem;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    .cta p{
+      margin:0;
+      max-width:700px;
+      color:rgba(255,255,255,.84);
+      line-height:1.7;
+    }
+
+    .actions{
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      min-width:150px;
+      padding:13px 18px;
+      border-radius:12px;
+      text-decoration:none;
+      font-weight:800;
+      transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+      white-space:nowrap;
+    }
+
+    .btn:hover{transform:translateY(-1px)}
+    .btn-primary{
+      color:#172033;
+      background:linear-gradient(180deg,#f6e8bc,#e7c874);
+      box-shadow:0 12px 20px rgba(0,0,0,.18);
+    }
+    .btn-secondary{
+      color:#fff;
+      background:rgba(255,255,255,.10);
+      border:1px solid rgba(255,255,255,.22);
+      backdrop-filter:blur(4px);
+    }
+
+    .footer{
+      margin-top:22px;
+      display:flex;
+      justify-content:space-between;
+      gap:16px;
+      align-items:center;
+      flex-wrap:wrap;
+      color:#6c7483;
+      font-size:.96rem;
+      padding:0 4px;
+    }
+
+    .footer strong{color:#2e3748}
+
+    @media (max-width: 900px){
+      body{padding:14px}
+      .inner{padding:22px 18px 22px}
+      .hero{grid-template-columns:1fr;gap:18px}
+      .hero-copy{padding-right:0}
+      .details-shell{grid-template-columns:1fr}
+      .cta{flex-direction:column;align-items:flex-start}
+    }
+
+    @media (max-width: 640px){
+      .detail-row{
+        grid-template-columns: 1fr 16px 1.3fr;
+        gap:8px;
+        padding:14px 0;
+      }
+      .label,.value{font-size:1rem}
+      .cta h3{font-size:1.45rem}
+      .actions{width:100%}
+      .btn{flex:1 1 220px}
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <main class="certificate">
+      <div class="top-glow"></div>
+      <div class="inner">
+        <div class="pattern" aria-hidden="true"></div>
+
+        <div class="greeting">Greetings, Mr. Kuldeep</div>
+
+        <section class="hero">
+          <div class="logo-wrap">
+            <img class="logo" src="https://thetechunique.com/wp-content/uploads/2023/03/cropped-cropped-Certificate-Logo.png" alt="TheTechUnique logo">
+          </div>
+
+          <div class="hero-copy">
+            <div class="eyebrow">Official Credential</div>
+            <h1>Certificate of Completion</h1>
+            <p class="subtitle">
+              This certificate is presented in recognition of successful course completion and demonstrated performance.
+            </p>
+          </div>
+        </section>
+
+        <div class="banner">
+          <img src="https://iili.io/qI0kdFf.jpg" alt="Certificate banner">
+        </div>
+
+        <section class="details-shell">
+          <div class="details-card" aria-label="certificate details">
+            <div class="detail-row">
+              <div class="label">Name</div>
+              <div class="sep">:</div>
+              <div class="value">Mr. Kuldeep</div>
+            </div>
+            <div class="detail-row">
+              <div class="label">Certificate No</div>
+              <div class="sep">:</div>
+              <div class="value">12004219</div>
+            </div>
+            <div class="detail-row">
+              <div class="label">Course</div>
+              <div class="sep">:</div>
+              <div class="value">Digital Cyber Crime Analysts</div>
+            </div>
+            <div class="detail-row">
+              <div class="label">Date</div>
+              <div class="sep">:</div>
+              <div class="value">22/10/2025</div>
+            </div>
+            <div class="detail-row">
+              <div class="label">Marks Obtained</div>
+              <div class="sep">:</div>
+              <div class="value">92% Pass</div>
+            </div>
+          </div>
+
+          <aside class="aside-card">
+            <div class="seal">Verified Achievement</div>
+            <h2>Awarded by TheTechUnique</h2>
+            <p>
+              Recognizing commitment, course completion, and academic excellence in cybersecurity learning.
+              Designed for clear presentation, premium visual appeal, and reliable static hosting on GitHub Pages.
+            </p>
+
+            <div class="highlight">
+              <div class="pill"><span>Credential Status</span><span>Completed</span></div>
+              <div class="pill"><span>Performance</span><span>Excellent</span></div>
+              <div class="pill"><span>Focus Area</span><span>Cyber Crime Analysis</span></div>
+            </div>
+          </aside>
+        </section>
+
+        <section class="cta">
+          <div>
+            <h3>Don’t Stop Here</h3>
+            <p>Level up your cybersecurity skills with advanced ethical hacking and professional training programs.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://thetechuniqueacademy.com/all-courses/" target="_blank" rel="noopener noreferrer">Enroll Now</a>
+            <a class="btn btn-secondary" href="https://api.whatsapp.com/send?phone=918235943260&text=Hello%20Sir%20I%20am%20interested%20in%20Complete%20Ethical%20Hacking%20Training" target="_blank" rel="noopener noreferrer">Contact Us</a>
+          </div>
+        </section>
+
+        <footer class="footer">
+          <div><strong>TheTechUnique</strong> • Elevate Your Cyber Security Skills</div>
+          <div>Premium static HTML • GitHub Pages ready</div>
+        </footer>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
